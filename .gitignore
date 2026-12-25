@@ -1,0 +1,15 @@
+/dashboard/target/
+/dashboard/emergency_log.csv
+/rescue-link-device-a/target/
+/rescue-link-device-a/.embuild/
+/rescue-link-device-b/target/
+/rescue-link-device-b/.embuild/
+
+# Rust build files
+/target/
+
+# ESP-IDF generated tools and cache
+/.embuild/
+
+/target/
+/.embuild/

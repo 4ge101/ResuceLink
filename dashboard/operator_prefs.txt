@@ -1,0 +1,4 @@
+onboarding_completed=true
+last_manual_chapter=6
+last_manual_page=0
+reduced_motion=false

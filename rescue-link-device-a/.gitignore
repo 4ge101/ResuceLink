@@ -1,0 +1,7 @@
+/target
+.embuild/
+
+# ESP-IDF build tools and downloaded dependencies
+.embuild/
+build/
+managed_components/
